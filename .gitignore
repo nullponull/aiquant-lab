@@ -75,3 +75,10 @@ logs/
 api_keys.txt
 secrets.txt
 .venv312/
+
+# 内部の運用文書（private の growth-watch/docs/aiquant-internal に移した・2026-12-05）
+docs/MEMORY_NOTES.md
+docs/MIGRATION_2026-06-10.md
+media/TODAY_LAUNCH_PLAN.md
+media/POSTING_STRATEGY.md
+media/docs/

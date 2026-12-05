@@ -180,7 +180,6 @@ aiquant-lab/
 │   ├── promo/         # X 投稿
 │   ├── docs/          # メディア戦略・運用ガイド
 │   ├── automation/    # 配信自動化 (publish_episode.py, systemd units)
-│   └── POSTING_STRATEGY.md
 │
 │ ── 派生プロジェクト ──
 ├── ventures/
