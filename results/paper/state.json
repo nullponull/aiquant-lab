@@ -255,6 +255,10 @@
     {
       "date": "2026-12-09",
       "equity": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "equity": NaN
     }
   ],
   "frozen": false,
